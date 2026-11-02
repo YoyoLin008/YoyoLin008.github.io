@@ -567,7 +567,6 @@ const renderExperience = () => `
     <header class="page-header split-header">
       <div>
         <h1>Experience</h1>
-        <p>My research, internships, education, and academic recognitions.</p>
       </div>
       <a class="text-link resume-link" href="${CONTACT.cv}" target="_blank" rel="noreferrer" aria-label="View resume (PDF)">
           ${icon('File')} View resume
