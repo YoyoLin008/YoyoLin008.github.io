@@ -22,10 +22,10 @@ const timelineData = [
     date: 'Fall 2026 - Present',
     logoUrl: 'assets/images/logos/uiuc-logo.png?v=20260427-logos',
     description:
-      'Working with Prof. Bertram Ludäscher and Yuanxi Fu to compare AI-generated and human-created conceptual models of the same funding-opportunity domain. Examining how each approach represents the domain’s concepts and relationships.',
+      'Working with Prof. Bertram Ludäscher and Dr. Yuanxi Fu to compare AI-generated and human-created conceptual models of the same funding-opportunity domain. Examining how each approach represents the domain’s concepts and relationships.',
     links: [
       { label: 'Prof. Bertram Ludäscher', href: 'https://ischool.illinois.edu/people/bertram-ludascher' },
-      { label: 'Yuanxi Fu', href: 'https://yuanxifu.site/' }
+      { label: 'Dr. Yuanxi Fu', href: 'https://yuanxifu.site/' }
     ]
   },
   {
@@ -46,7 +46,7 @@ const timelineData = [
     links: [{ label: 'Prof. Chenhao Ma', href: 'https://sds.cuhk.edu.cn/en/teacher/631' }]
   },
   {
-    role: 'Undergraduate Research Assistant (LLMs as Peer Reviewers)',
+    role: 'Undergraduate Researcher (LLMs as Peer Reviewers)',
     organization: 'University of Illinois Urbana-Champaign',
     date: 'Jan 2026 - May 2026',
     logoUrl: 'assets/images/logos/uiuc-logo.png?v=20260427-logos',
