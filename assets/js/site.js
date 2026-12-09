@@ -58,9 +58,9 @@ const timelineData = [
     role: 'Project Lead',
     organization: 'Illinois Data Science Club',
     orgLink: 'https://www.instagram.com/uiucdsc/',
-    date: 'May 2025 - Present',
+    date: 'May 2025 - Dec 2026',
     logoUrl: 'assets/images/logos/illinois-data-science-club-logo.png?v=20260427-logos',
-    description: 'Mentoring and leading student teams to participate in Data Dive projects.'
+    description: 'Mentored and led student teams participating in Data Dive projects.'
   }
 ];
 
