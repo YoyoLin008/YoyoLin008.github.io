@@ -319,6 +319,11 @@ h1 {
   padding-left: 1rem;
 }
 
+.education-dates {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
 .border-note h3,
 .border-note h4,
 .award-list h3,

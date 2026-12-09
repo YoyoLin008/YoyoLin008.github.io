@@ -500,7 +500,7 @@ const renderHome = () => `
       <p class="eyebrow">Information Sciences + Data Science @ UIUC</p>
       <h1>Hi, I'm Yoyo Lin.</h1>
       <p class="lead">
-        I'm an Information Sciences and Data Science student at the University of Illinois Urbana-Champaign. My work spans data analysis, machine learning, and research on language models, with a focus on turning complex data into useful insights.
+        I study Information Sciences and Data Science at the University of Illinois Urbana-Champaign. My research looks at how AI systems find scientific evidence and how AI-generated conceptual models compare with those people build.
       </p>
       <div class="social-row" aria-label="Social links">
         <a href="${CONTACT.github}" target="_blank" rel="noreferrer" aria-label="GitHub">${icon('github')}</a>
@@ -535,6 +535,7 @@ const renderAcademicBackground = () => `
           </div>
           <div class="border-note">
             <h3>University of Illinois Urbana-Champaign</h3>
+            <p class="education-dates">2024–2026</p>
             <p class="accent-text">B.S. Information Sciences + Data Science</p>
             <p>Minor in Computer Science</p>
           </div>
@@ -610,7 +611,7 @@ const publications = [
     title: 'When Evidence Sets Become Relevance Lists: A Controlled Audit of Scientific Retrieval Evaluation',
     author: 'Yunya Lin',
     year: '2026',
-    status: 'Submitted',
+    status: 'Under peer review',
     image: 'assets/images/publications/evidence-annotation-structure.png',
     imageAlt: 'Paper figure comparing evidence completion gaps by annotation structure in QASPER and SciFact.',
     imageCaption: 'From the paper · Annotation structure',
