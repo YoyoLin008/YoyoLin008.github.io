@@ -535,7 +535,7 @@ const renderAcademicBackground = () => `
           </div>
           <div class="border-note">
             <h3>University of Illinois Urbana-Champaign</h3>
-            <p class="education-dates">2024–2026</p>
+            <p class="education-dates">Aug 2026 – Dec 2026</p>
             <p class="accent-text">B.S. Information Sciences + Data Science</p>
             <p>Minor in Computer Science</p>
           </div>
